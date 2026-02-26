@@ -26,7 +26,8 @@ A production-ready, fully configurable Shopify section that enables merchants to
 
 ## Preview
 
-> Add your screenshots here after deploying the section.
+<img width="2289" height="892" alt="image" src="https://github.com/user-attachments/assets/1c6ad616-1f48-4792-8fb4-cb1a4a9b8f83" />
+
 
 ---
 
